@@ -34,4 +34,4 @@ Hierarchical probabilistic models can be cast in a form involving local and glob
 <img src="https://render.githubusercontent.com/render/math?math=\mathcal{L}_{\mathbf{z}}=\frac{1}{N}\sum_{i=1}^N[\mathbb{E}_{q_{\theta_i}(\mathbf{z}_i)}[\log p(\mathbf{x}_i|\mathbf{z}_i) %2B \log p(\mathbf{z}_i|{\beta}) - \log q_{{\theta}_i}(\mathbf{z}_i)]]">,  
 <img src="https://render.githubusercontent.com/render/math?math=\mathcal{L}_{{\beta}} = \mathbb{E}_{q_{\lambda}({\beta})}[\sum_{i=1}^N\log p(\mathbf{z}_i|{\beta}) %2B \log p({\beta}) - \log q_{\lambda}({\beta})]">
 
-In tensorflow, the separation of trainable parameters can be realized by setting different variable scopes. In pytorch, the separation needs to be specified manually.  Please refer to [API] for more implementation details.
+In tensorflow, the separation of trainable parameters can be realized by setting different variable scopes. In pytorch, the separation needs to be specified manually.  Please refer to [API](https://github.com/yc14600/hsvi/wiki/API) for more implementation details.
