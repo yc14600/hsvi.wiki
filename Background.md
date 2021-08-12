@@ -1,4 +1,3 @@
-## Background
 
 In probabilistic models, the posterior of a random variable <img src="https://render.githubusercontent.com/render/math?math=\mathbf{z}"> can be expressed through the Bayesian rule:
 
