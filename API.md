@@ -1,8 +1,14 @@
 
 
-In general, HSVI constructs objectives of all scopes automatically. Users only need to specify which  
+In general, HSVI constructs objectives of all scopes automatically. Users need to specify which scope that latent variables and observations  belong to. HSVI also supports applying different optimizers for different scopes, hence, optimizers are configured for each scope as well. 
 
-## Tensorflow
+This package includes implementations on both tensorflow (1.15) and pytorch (1.9). The main difference is that the tensorflow version requires static graph and the pytorch version requires dynamic graph. This difference mainly lies in the definition of the model and some examples for it can be found in [Examples](https://github.com/yc14600/hsvi/wiki/Examples).
+
+Following is the API introduction for both versions: 
 
 
-## Pytorch
+### Tensorflow
+
+
+
+### Pytorch
