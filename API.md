@@ -7,8 +7,8 @@ This package includes implementations on both tensorflow (1.15) and pytorch (1.9
 Following is the API introduction for both versions: 
 
 
-### [Tensorflow](https://github.com/yc14600/hsvi/wiki/API-Tensorflow)
+### [Tensorflow](https://github.com/yc14600/hsvi/wiki/Tensorflow)
 
 
 
-### [Pytorch](https://github.com/yc14600/hsvi/wiki/API-Pytorch)
+### [Pytorch](https://github.com/yc14600/hsvi/wiki/Pytorch)
