@@ -40,7 +40,7 @@ Usage example:
 
 ##### Methods
 
-  
+  [_build_loss_and_gradients](https://github.com/yc14600/hsvi/wiki/Tensorflow-API-build-loss)
 
   [_build_scope_loss_and_gradients](https://github.com/yc14600/hsvi/wiki/Tensorflow-API-build-scope)
 
