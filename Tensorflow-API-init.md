@@ -28,3 +28,7 @@ Create an instance of Hierarchy_SVI. All the arguments are optional because they
                 Defaults to {}.
         
 ```
+Usage example:
+```
+    inference = Hierarchy_SVI(vi_types={'global':vi_type},optimizer={'global':model.optimizer},train_size=TRAIN_SIZE,latent_vars={'global':{pz:model.qz}},data={'global':{px:model.x}})        
+```
