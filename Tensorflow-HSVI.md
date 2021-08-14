@@ -48,6 +48,8 @@ Usage example:
 
   [_build_MAP_MLE_and_grads](https://github.com/yc14600/hsvi/wiki/Tensorflow-HSVI-Methods/#_build_MAP_MLE_and_grads)
 
+  [_config_optimizer](https://github.com/yc14600/hsvi/wiki/Tensorflow-HSVI-Methods/#_config_optimizer)
+
 ##### Attributes
 
 
