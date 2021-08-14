@@ -1,3 +1,6 @@
+
+
+
 ###### _build_loss_and_gradients
 
 Build loss and gradients for all scopes
@@ -53,4 +56,13 @@ Build MAP or MLE loss.
 
     Returns:
             tuple: a tuple of loss and gradients for a specific scope
+```
+
+###### _config_optimizer
+ 
+Config default optimizer in a specified scope.
+
+```
+    Args:
+            scope (str): the scope name
 ```
