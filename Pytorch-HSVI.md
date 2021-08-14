@@ -50,9 +50,9 @@ Usage example:
 
   [_build_scope_loss](https://github.com/yc14600/hsvi/wiki/Pytorch-HSVI-Methods/#_build_scope_loss)
 
-  [_build_reparam_ELBO_and_grads](https://github.com/yc14600/hsvi/wiki/Pytorch-HSVI-Methods/#_build_reparam_ELBO_and_grads)
+  [_build_reparam_ELBO](https://github.com/yc14600/hsvi/wiki/Pytorch-HSVI-Methods/#_build_reparam_ELBO)
 
-  [_build_MAP_MLE_and_grads](https://github.com/yc14600/hsvi/wiki/Pytorch-HSVI-Methods/#_build_MAP_MLE_and_grads)
+  [_build_MAP_MLE](https://github.com/yc14600/hsvi/wiki/Pytorch-HSVI-Methods/#_build_MAP_MLE)
 
   [_config_optimizer](https://github.com/yc14600/hsvi/wiki/Pytorch-HSVI-Methods/#_config_optimizer)
 
