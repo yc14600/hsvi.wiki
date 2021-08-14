@@ -7,9 +7,9 @@
 
 
 ##### Functions
-```
-[__init__](https://github.com/yc14600/hsvi/wiki/Tensorflow-API-init) 
-```
+
+    [__init__](https://github.com/yc14600/hsvi/wiki/Tensorflow-API-init) 
+
 Create an instance of Hierarchy_SVI. All the arguments are optional because they may need to be specified in different context according the model.
 
 ```
