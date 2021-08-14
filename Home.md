@@ -24,4 +24,7 @@ Following is the API introduction for both versions:
 Provides examples of applying HSVI to several probabilistic models. 
 
 [BNN](https://github.com/yc14600/hsvi/wiki/Examples/#Bayesian-Neural-Network) 
+
 [VAE](https://github.com/yc14600/hsvi/wiki/Examples/#Variational-Auto-Encoder)
+
+[Reviewer Bias IRT model](https://github.com/yc14600/hsvi/wiki/Examples/#Reviewer-Bias-IRT-model)
