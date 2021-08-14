@@ -40,3 +40,17 @@ Build ELBO loss of VI, which relies on reparameterization trick if the KL term i
     Returns:
             tuple: a tuple of loss and gradients for a specific scope
 ```
+
+###### _build_MAP_MLE_and_grads
+
+Build MAP or MLE loss.
+
+```
+    Args:
+            scope (str): the scope name.
+            var_list (list): the list of trainable variables in a specific scope.
+            vi_type (str): the type of inference methods, can be ['MAP','MLE'].
+
+    Returns:
+            tuple: a tuple of loss and gradients for a specific scope
+```
