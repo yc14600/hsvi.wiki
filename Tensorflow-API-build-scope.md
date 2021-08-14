@@ -1,3 +1,12 @@
+###### _build_loss_and_gradients
+
+Build loss and gradients for all scopes
+
+```
+    Returns:
+            tuple: the tuple of losses and gradients
+```
+
 ```
 _build_scope_loss_and_gradients
 ```
