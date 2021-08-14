@@ -54,4 +54,4 @@ Usage example:
 
 ##### Attributes
 
-
+Attributes are as the same as [Parameters](#Parameters)
