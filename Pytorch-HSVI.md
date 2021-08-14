@@ -46,15 +46,15 @@ Usage example:
 
   [update](https://github.com/yc14600/hsvi/wiki/Pytorch-HSVI-Methods/#update)
 
-  [_build_loss_and_gradients](https://github.com/yc14600/hsvi/wiki/Tensorflow-HSVI-Methods/#_build_loss_and_gradients)
+  [_build_loss](https://github.com/yc14600/hsvi/wiki/Pytorch-HSVI-Methods/#_build_loss)
 
-  [_build_scope_loss_and_gradients](https://github.com/yc14600/hsvi/wiki/Tensorflow-HSVI-Methods/#_build_scope_loss_and_gradients)
+  [_build_scope_loss](https://github.com/yc14600/hsvi/wiki/Pytorch-HSVI-Methods/#_build_scope_loss)
 
-  [_build_reparam_ELBO_and_grads](https://github.com/yc14600/hsvi/wiki/Tensorflow-HSVI-Methods/#_build_reparam_ELBO_and_grads)
+  [_build_reparam_ELBO_and_grads](https://github.com/yc14600/hsvi/wiki/Pytorch-HSVI-Methods/#_build_reparam_ELBO_and_grads)
 
-  [_build_MAP_MLE_and_grads](https://github.com/yc14600/hsvi/wiki/Tensorflow-HSVI-Methods/#_build_MAP_MLE_and_grads)
+  [_build_MAP_MLE_and_grads](https://github.com/yc14600/hsvi/wiki/Pytorch-HSVI-Methods/#_build_MAP_MLE_and_grads)
 
-  [_config_optimizer](https://github.com/yc14600/hsvi/wiki/Tensorflow-HSVI-Methods/#_config_optimizer)
+  [_config_optimizer](https://github.com/yc14600/hsvi/wiki/Pytorch-HSVI-Methods/#_config_optimizer)
 
 ##### Attributes
 
