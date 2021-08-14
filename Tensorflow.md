@@ -46,6 +46,8 @@ Usage example:
 
   [_build_reparam_ELBO_and_grads](https://github.com/yc14600/hsvi/wiki/Tensorflow-HSVI-Methods/#_build_reparam_ELBO_and_grads)
 
+  [_build_MAP_MLE_and_grads](https://github.com/yc14600/hsvi/wiki/Tensorflow-HSVI-Methods/#_build_MAP_MLE_and_grads)
+
 ##### Attributes
 
 
