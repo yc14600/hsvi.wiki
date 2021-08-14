@@ -1,3 +1,18 @@
+###### update
+
+Update step of parameters in one scope.
+
+```
+    Args:
+            scope (str): 
+                the scope name.
+            retain_graph (bool, optional): 
+                whether or not to retain the graph after computing gradients each time. 
+                Defaults to False.
+
+    Returns:
+            scalar: computed loss at the step
+```
 
 ###### _build_loss
 
@@ -46,3 +61,32 @@ Loss function of ELBO of VI, which relies on reparameterization trick if the KL 
     Returns:
             scalar: final loss
 ```
+
+###### _build_MAP_MLE
+
+Build loss function of MAP or MLE loss.
+
+```
+    Args:
+            data (dict): 
+                observations in this scope, including the random variable that represents the data (px) and observered samples (qx), e.g. {px:qx}.
+            latent_vars (dict): 
+                latent random variables in this scope, including the prior (pz) and posterior (qz), e.g. {pz:qz,pw:qw}.
+            vi_type (type):
+                vi_type applied in this scope.
+            extra_loss (scalar, optional): 
+                other losses in this scope, it's used to add customized losses other than the usual loss of VI, MAP, or MLE. 
+                Defaults to 0.
+    Returns:
+            scalar: final loss
+```
+
+###### _config_optimizer
+
+Config default optimizer for a specified scope.
+
+```
+    Args:
+            scope (str): the scope name.
+```
+
