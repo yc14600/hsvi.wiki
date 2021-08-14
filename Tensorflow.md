@@ -8,10 +8,12 @@
 
 ##### Functions
 ```
-__init__
-""" Create an instance of Hierarchy_SVI. All the arguments are optional because they may need to be specified in different context according the model.
+__init__ 
+```
+Create an instance of Hierarchy_SVI. All the arguments are optional because they may need to be specified in different context according the model.
 
-        Args:
+```
+       Args:
             latent_vars (dict, optional): 
                 latent random variables in each scope, including the prior (pz) and posterior (qz), e.g. {'global':{pz:qz,pw:qw}}. 
                 Defaults to {}.
@@ -33,8 +35,25 @@ __init__
             extra_loss (dict, optional): 
                 other losses in each scope, it's used to add custmoized losses other than the usual loss of VI, MAP, or MLE. 
                 Defaults to {}.
-        """
+        
 ```
+```
+build_scope_loss_and_gradients
+```
+build loss and gradients for a specific scope.
+
+```
+    Args:
+            scope (str): the scope name.
+            vi_type (str): the typr of inference methods, the supported types are [KLqp, KLqp_analytic, MAP, MLE].
+            var_dict (dict): the trainable variables of each scope.
+            losses (dict): the built loss of each scope.
+            grads_and_vars (dict): the variable gradients of each scope.
+
+    Raises:
+            TypeError: raise error when get not-supported vi_type
+```
+
 
 ##### Attributes
 
