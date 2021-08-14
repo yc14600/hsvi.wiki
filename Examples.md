@@ -1,8 +1,8 @@
-### Bayesian Neural Network (BNN)
+### Bayesian Neural Network
 
 
 
-### Variational Auto Encoder (VAE)
+### Variational Auto Encoder
 
 
 ### Reviewer Bias IRT model
