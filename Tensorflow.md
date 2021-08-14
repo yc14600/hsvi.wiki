@@ -44,7 +44,7 @@ Usage example:
 
   [_build_scope_loss_and_gradients](https://github.com/yc14600/hsvi/wiki/Tensorflow-HSVI-Methods/#_build_scope_loss_and_gradients)
 
-
+  [_build_reparam_ELBO_and_grads](https://github.com/yc14600/hsvi/wiki/Tensorflow-HSVI-Methods/#_build_reparam_ELBO_and_grads)
 
 ##### Attributes
 
