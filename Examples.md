@@ -17,3 +17,7 @@ We can train the decoder and encoder simultaneously in an end-to-end fashion by 
   * [Implementation with Pytorch](https://github.com/yc14600/hsvi/blob/master/hsvi/pytorch/examples/example_VAE.ipynb)
 
 ### Reviewer Bias IRT model
+
+
+  * [Implementation with Tensorflow](https://github.com/yc14600/hsvi/blob/master/hsvi/tensorflow/examples/example_reviewer_bias_model.ipynb)
+  * [Implementation with Pytorch](https://github.com/yc14600/hsvi/blob/master/hsvi/pytorch/examples/example_reviewer_bias_model.ipynb)
