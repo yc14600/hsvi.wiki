@@ -60,7 +60,7 @@ Build MAP or MLE loss.
 
 ###### _config_optimizer
  
-Config default optimizer in a specified scope.
+Config default optimizer in a specified scope, which is Adam with learning_rate=0.01 and decay is stair case (1000,0.9).
 
 ```
     Args:
