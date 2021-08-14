@@ -23,4 +23,4 @@ Following is the API introduction for both versions:
 ## [Examples](https://github.com/yc14600/hsvi/wiki/Examples)
 Provides examples of applying HSVI to several probabilistic models. 
 
-[BNN](https://github.com/yc14600/hsvi/wiki/Examples/#Bayesian Neural Network (BNN)) 
+[BNN](https://github.com/yc14600/hsvi/wiki/Examples/#Bayesian-Neural-Network) 
