@@ -7,9 +7,9 @@ Build loss and gradients for all scopes
             tuple: the tuple of losses and gradients
 ```
 
-```
-_build_scope_loss_and_gradients
-```
+
+###### _build_scope_loss_and_gradients
+
 build loss and gradients for a specific scope.
 
 ```
