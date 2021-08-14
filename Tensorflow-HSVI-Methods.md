@@ -24,3 +24,19 @@ build loss and gradients for a specific scope.
             TypeError: raise error when get not-supported vi_type
 ```
 
+###### _build_reparam_ELBO_and_grads
+
+Build ELBO loss of VI, which relies on reparameterization trick if the KL term is not analytic.
+
+```
+    Args:
+            scope (str): the scope name
+            var_list (list): the trainable variables in a specific scope
+            vi_type (str): the type of VI, can be [KLqp, KLqp_analytic]. KLqp uses reparameterization trick for computing the KL term, KLqp_analytic uses the analytic form for computing the KL term.
+
+    Raises:
+            TypeError: raise error for qz that is not a random variable.
+
+    Returns:
+            tuple: a tuple of loss and gradients for a specific scope
+```
