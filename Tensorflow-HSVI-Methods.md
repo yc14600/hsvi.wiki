@@ -1,5 +1,19 @@
+###### update
 
+Update step of parameters in one scope.
 
+```
+    Args:
+            scope (str): 
+                the scope name.
+            feed_dict (dict, optional): 
+                feed_dict for place holders in the specified scope.
+            sess (tf.Session, optional):
+                the session that contains the computation graph.
+
+    Returns:
+            dict: the update step and loss
+```
 
 ###### _build_loss_and_gradients
 
@@ -66,3 +80,4 @@ Config default optimizer in a specified scope, which is Adam with learning_rate=
     Args:
             scope (str): the scope name
 ```
+
