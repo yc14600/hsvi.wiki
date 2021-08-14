@@ -2,7 +2,7 @@
 # User Guide of HSVI
 
 ## [Background](https://github.com/yc14600/hsvi/wiki/Background)
-Introduces the technique background of HSVI.
+Introduces the technique background of HSVI, including brief introduction of Variational Inference (VI), Stochastic Variational Inference (SVI), and Hierarchical Stochastic Variational Inference (HSVI).
 
 ## [API](https://github.com/yc14600/hsvi/wiki/API)
 
