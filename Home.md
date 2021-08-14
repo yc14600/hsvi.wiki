@@ -21,7 +21,8 @@ Following is the API introduction for both versions:
 #### [Pytorch](https://github.com/yc14600/hsvi/wiki/Pytorch-HSVI)
 
 ## [Examples](https://github.com/yc14600/hsvi/wiki/Examples)
-Provides examples of applying HSVI to several probabilistic models. 
+
+To demonstrate how to apply HSVI to different models, here are several examples in both Tensorflow and Pytorch:  
 
 #### [BNN](https://github.com/yc14600/hsvi/wiki/Examples/#Bayesian-Neural-Network) 
 
