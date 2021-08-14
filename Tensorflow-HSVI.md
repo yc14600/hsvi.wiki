@@ -40,6 +40,8 @@ Usage example:
 
 ##### Methods
 
+  [update](https://github.com/yc14600/hsvi/wiki/Tensorflow-HSVI-Methods/#update)
+
   [_build_loss_and_gradients](https://github.com/yc14600/hsvi/wiki/Tensorflow-HSVI-Methods/#_build_loss_and_gradients)
 
   [_build_scope_loss_and_gradients](https://github.com/yc14600/hsvi/wiki/Tensorflow-HSVI-Methods/#_build_scope_loss_and_gradients)
