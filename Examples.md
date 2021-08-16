@@ -17,6 +17,10 @@ We can train the decoder and encoder simultaneously in an end-to-end fashion by 
   * [Implementation with Pytorch](https://github.com/yc14600/hsvi/blob/master/hsvi/pytorch/examples/example_VAE.ipynb)
 
 ### Reviewer Bias IRT model
+This model is for evaluating reviewers' bias and papers' true quality in a peer review scenario. It is inspired by the [IRT](https://en.wikipedia.org/wiki/Item_response_theory) model. In brief, each reviewer gets a latent variable <img src="https://render.githubusercontent.com/render/math?math=\mathbf{b}"> to represent the *bias* of the reviewer, each paper gets a latent variable <img src="https://render.githubusercontent.com/render/math?math=\mathbf{\nu}"> to represent the *true quality* of the paper. The <img src="https://render.githubusercontent.com/render/math?math=\mathbf{b}"> is a K-dimensional variable that each element represents the bias over each quality level, K is number of quality levels. The observations <img src="https://render.githubusercontent.com/render/math?math=\mathbf{y}"> are the score of each paper given by each reviewer, which is the quality level of the paper estimated by the reviewer. The full definition of the model is as below:
+
+prior of <img src="https://render.githubusercontent.com/render/math?math=\mathbf{b}">: <img src="https://render.githubusercontent.com/render/math?math=p(\mathbf{b})=\mathcal{N}(0,I)">
+ 
 
 
   * [Implementation with Tensorflow](https://github.com/yc14600/hsvi/blob/master/hsvi/tensorflow/examples/example_reviewer_bias_model.ipynb)
